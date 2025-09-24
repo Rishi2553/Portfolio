@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Rishi Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+
+</head>
+<body>
+  
+  
+
+  <div class="profile-container">
+  <div class="profile-photo">
+    <img src="images/profile_images/profile.jpg" alt="Profile Photo">
+  </div>
+  <div class="message-container">
+    <div class="whatsapp-bubble">Hi, I'm Rishi</div>
+  </div>
+</div>
+
+
+    <button class="corner-btn top-left">Contacts</button>
+<button id="darkModeToggle" class="corner-btn dark-toggle" title="Dark/Light Mode">🌙</button>
+    <button class="corner-btn top-right">Projects</button>
+    <button class="corner-btn bottom-left">Education</button>
+    <button class="corner-btn bottom-right">Experience</button>
+
+  <div class="contact-box" id="contactBox" style="display:none">
+  <div class="contact-item">
+    <img class="contact-logo" src="images/logo/phone.png" alt="Phone">
+    <span>9941796850</span>
+  </div>
+  <div class="contact-item">
+    <img class="contact-logo" src="images/logo/mail.png" alt="Email">
+    <a href="mailto:rishipanneerselvam@gmail.com" class="contact-link">rishipanneerselvam@gmail.com</a>
+  </div>
+  <div class="contact-item">
+    <img class="contact-logo" src="images/logo/location.png" alt="Location">
+    <span>Chennai</span>
+  </div>
+  <div class="contact-item">
+    <img class="contact-logo" src="images/logo/linkedin.png" alt="Name">
+      <a href="https://www.linkedin.com/in/rishi-panneerselvam/" target="_blank" class="contact-link">Rishi Panneerselvam</a>
+
+  </div>
+  <div class="contact-item">
+    <img class="contact-logo" src="images/logo/github.png" alt="GitHub">
+    <a href="https://github.com/Rishi2553" target="_blank" class="contact-link">Rishi2553</a>
+  </div>
+  <div class="contact-item">
+    <img class="contact-logo" src="images/logo/leetcode.png" alt="Social">
+    <a href="https://leetcode.com/u/Rishi2553/" target="_blank" class="contact-link">Rishi2553</a>
+  </div>
+</div>
+
+
+    <div class="education-box" id="educationBox" style="display:none;">
+      <div class="education-item">
+        <span class="education-year">2018 - 2019</span>
+        <span class="education-institution">SHRIRAM MATRICULATION SCHOOL, Chennai</span>
+        <span class="education-details">SSLC</span>
+        <span class="education-percentage">Percentage: 71.6%</span>
+      </div>
+      <div class="education-item">
+        <span class="education-year">2019 - 2022</span>
+        <span class="education-institution">SAIRAM POLYTECHNIC COLLEGE</span>
+        <span class="education-details">Diploma in Mechanical Engineering</span>
+        <span class="education-percentage">Percentage: 89%</span>
+      </div>
+      <div class="education-item">
+        <span class="education-year">2023 - PRESENT</span>
+        <span class="education-institution">SRM EASWARI ENGINEERING COLLEGE</span>
+        <span class="education-details">Bachelor of Engineering in Computer Science and Engineering</span>
+        <span class="education-cgpa">CGPA: 6.71 / 10</span>
+      </div>
+    </div>
+
+    <div class="experience-box" id="experienceBox" style="display:none;">
+      <div class="experience-item">
+        <span class="experience-company">Prodigy InfoTech</span>
+        <span class="experience-duration">FEB 2025 – FEB 2025</span>
+        <span class="experience-role">Web Development Intern</span>
+        <!-- <p class="experience-description">
+          Successfully completed a 1-month Web Development internship at Prodigy InfoTech with outstanding remarks.<br>
+          Developed responsive web pages using HTML, CSS, and JavaScript in a collaborative remote setup.
+        </p> -->
+      </div>
+      <div class="experience-item">
+        <span class="experience-company">Sanmar Engineering Private Limited</span>
+        <span class="experience-duration">JULY 2022 - JULY 2023</span>
+        <span class="experience-role">Junior Engineer Trainee</span>
+        <!-- <p class="experience-description">
+          Monitored and optimized production flow to ensure operational efficiency and streamline manufacturing processes.<br>
+          Collaborated with teams to improve workflows and implement best practices in production.<br>
+          Conducted quality inspections on subcontracted products, enhancing compliance and sharpening analytical skills.
+        </p> -->
+      </div>
+      <div class="experience-item">
+        <span class="experience-company">Shriram Matriculation School</span>
+        <span class="experience-duration">JANUARY 2025 - PRESENT</span>
+        <span class="experience-role">Python Instructor</span>
+        <!-- <p class="experience-description">
+          Invited by former school to conduct programming sessions for students.<br>
+          Taught Python fundamentals such as variables, loops, conditionals, and functions using interactive examples.<br>
+          Guided students in building logical thinking and foundational coding skills through practical exercises.
+        </p> -->
+      </div>
+    </div>
+
+    <div class="projects-box" id="projectsBox" style="display:none;">
+      <div class="project-item">
+        <a href="https://github.com/Rishi2553/Bus_Tracking_System_CLI_Based_Simulation" target="_blank" class="project-link">
+          Bus_Tracking_System_CLI_Based_Simulation
+        </a>
+        <div class="project-tech-stack">
+          <strong>Tech Stack:</strong> Java, File I/O, OOP (Object-Oriented Programming), CLI.
+        </div>
+        <div class="project-overview">
+          <strong>Overview:</strong> Simulated a real-time bus operation system with separate Conductor and Passenger CLI interfaces. Implemented ticket issuing, stop tracking, and passenger count estimation at specific stops. Designed modular classes using OOP principles and stored live data persistently via File I/O. Included predefined route mapping for realistic simulation without external UI frameworks.
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="resume-download-section">
+ 
+  <div class="resume-download-text">
+Download my resume below  </div>
+  <a href="files/Rishi_P_310622104310 .pdf" download class="resume-download-btn">
+    Download
+  </a>
+</div>
+
+  <script src="script.js"></script>
+</body>
+</html>

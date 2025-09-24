@@ -1,0 +1,511 @@
+
+body {
+  background: url("images/background_image/light.jpg") no-repeat center center fixed;
+  background-size: cover;
+  min-height: 100vh;
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  max-width: 480px;
+  padding: 0 12px;
+  box-sizing: border-box;
+}
+.profile-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 300px;
+  margin: 0 auto 40px auto;
+  width: 100%;
+}
+.profile-photo {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 4px solid #000;
+  margin-bottom: 28px;
+  background: #fff;
+  flex-shrink: 0;
+}
+.profile-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.whatsapp-bubble {
+  text-align: center;
+  /* plus other styling */
+}
+.whatsapp-bubble {
+  background: rgba(178, 238, 238, 0.85);
+  color: #111;
+  padding: 18px 24px;
+  border-radius: 26px 26px 26px 8px;
+  /* border: 1px solid #000000; */
+  font-size: 1.2em;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  word-wrap: break-word;
+  white-space: normal;
+  text-align: center;
+}
+/* Corner Buttons Styles */
+.corner-btn {
+  position: fixed;
+  width: 250px;
+  height: 250px;
+  color: #fff;
+  font-size: 1em;
+  font-family: 'Roboto', sans-serif;
+  border: none;
+  z-index: 99;
+  text-align: center;
+  padding: 32px 18px;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.16);
+  transition: all 0.3s ease;
+  overflow: hidden;
+  filter: brightness(1);
+  background: #3b82f6;
+}
+/* Top Left */
+.corner-btn.top-left {
+  top: 0;
+  left: 0;
+  border-radius: 0 0 250px 0;
+  background: #3b82f6;
+}
+
+/* Top Right */
+.corner-btn.top-right {
+  top: 0;
+  right: 0;
+  border-radius: 0 0 0 250px;
+  text-align: center;
+  padding: 32px 18px 18px 32px;
+}
+
+.corner-btn.bottom-left {
+  bottom: 0;
+  left: 0;
+  border-radius: 0 250px 0 0;
+  padding: 18px 32px 32px 18px;
+}
+
+/* Bottom Right */
+.corner-btn.bottom-right {
+  bottom: 0;
+  right: 0;
+  border-radius: 250px 0 0 0;
+  padding: 18px 18px 32px 32px;
+}
+
+/* Hover effect */
+.corner-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.35);
+  filter: brightness(1.25);
+  font-size: 1em;
+  z-index: 10;
+}
+/* Active (click) effect */
+.corner-btn:active {
+  filter: brightness(0.65);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+  transform: scale(1.05);
+}
+/* Responsive Styles for smaller screens */
+@media (max-width: 600px) {
+  .profile-photo {
+    width: 120px;
+    height: 120px;
+    border-width: 3px;
+    margin-bottom: 20px;
+  }
+  .profile-container {
+    max-width: 260px;
+    margin: 0 8px 30px 8px;
+  }
+  .whatsapp-bubble {
+    font-size: 1em;
+    padding: 14px 20px;
+  }
+  .corner-btn {
+    width: 90px;
+    height: 90px;
+    padding: 24px 12px;
+    font-size: 0.9em;
+  }
+}
+/* Contact Box Style */
+.contact-box {
+  position: fixed;
+  top: 50%;
+  left: 25vw;
+  transform: translate(-50%, -50%);
+  min-width: 400px;
+  max-width: 340px;
+  background: rgba(178, 238, 238, 0.85);
+  border: 2px solid #6B7280;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.13);
+  padding: 28px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  z-index: 1001;
+}
+.contact-item {
+  display: flex;
+  align-items: center;
+  font-size: 1.07em;
+  gap: 12px;
+  word-break: break-word;
+  margin-bottom: 36px;
+}
+.contact-logo {
+  width: 40px;
+  height: 40px;
+  margin-right: 10px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+.contact-link {
+  text-decoration: none;
+  color: #222;
+  transition: color 0.15s;
+}
+.contact-link:hover {
+  color: #3294c5;
+  text-decoration: underline;
+}
+/* Education Box */
+.education-box {
+  position: fixed;
+  top: 50%;
+  left: 25vw;
+  transform: translate(-50%, -50%);
+  min-width: 400px;
+  max-width: 340px;
+  background: rgba(178, 238, 238, 0.85);
+  border: 2px solid #6B7280;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.13);
+  padding: 28px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  z-index: 1001;
+  font-family: 'Roboto', sans-serif;
+  color: #374151;
+}
+.education-item {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 1.05em;
+  word-break: break-word;
+}
+.education-year {
+  font-weight: 700;
+  font-size: 1.1em;
+}
+.education-institution {
+  font-weight: 600;
+  color: #1E293B;
+}
+.education-details, .education-percentage, .education-cgpa {
+  font-weight: 400;
+  color: #4B5563;
+}
+/* Experience Box */
+.experience-box {
+  position: fixed;
+  top: 50%;
+  left: 75vw;
+  transform: translate(-50%, -50%);
+  min-width: 400px;
+  max-width: 340px;
+  background: rgba(178, 238, 238, 0.85);
+  border: 2px solid #6B7280;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.13);
+  padding: 28px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  z-index: 1001;
+  font-family: 'Roboto', sans-serif;
+  color: #374151;
+}
+.experience-item {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 1.05em;
+  word-break: break-word;
+}
+.experience-company {
+  font-weight: 700;
+  font-size: 1.1em;
+}
+.experience-duration {
+  font-weight: 600;
+  font-style: italic;
+  color: #4B5563;
+}
+.experience-role {
+  font-weight: 600;
+  color: #1E293B;
+}
+.experience-description {
+  font-weight: 400;
+  color: #4B5563;
+}
+/* Projects Box */
+.projects-box {
+  position: fixed;
+  top: 50%;
+  left: 75vw;
+  transform: translate(-50%, -50%);
+  min-width: 400px;
+  max-width: 340px;
+  background:rgba(178, 238, 238, 0.85);
+  border: 2px solid #6B7280;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.13);
+  padding: 28px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  z-index: 1001;
+  font-family: 'Roboto', sans-serif;
+  color: #374151;
+}
+.project-item {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  font-size: 1.05em;
+  word-break: break-word;
+}
+.project-link {
+  font-weight: 700;
+  font-size: 1.1em;
+  color: #1E293B;
+  text-decoration: none;
+}
+.project-link:hover {
+  color: #3294c5;
+  text-decoration: underline;
+}
+.project-tech-stack,
+.project-overview {
+  font-weight: 400;
+  color: #4B5563;
+}
+/* Responsive for education, experience, projects */
+@media (max-width: 600px) {
+  .contact-box,
+  .education-box,
+  .experience-box,
+  .projects-box {
+    left: 10vw !important;
+    min-width: 220px;
+    max-width: 260px;
+    padding: 24px 18px;
+  }
+  .profile-container {
+    max-width: 200px;
+  }
+}
+.resume-download-section {
+  position: fixed;
+  left: 50%;
+  bottom: 32px;
+  transform: translateX(-50%);
+  z-index: 999;
+  width: 90vw;
+  max-width: 370px;
+  background: rgba(178, 238, 238, 0.85);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.10);
+  border-radius: 16px;
+  padding: 22px 16px 18px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.resume-download-line {
+  width: 66%;
+  border: none;
+  height: 2px;
+  background-color: #d15c38;
+  margin-bottom: 10px;
+  margin-top: 0;
+}
+
+.resume-download-text {
+  margin-bottom: 12px;
+  font-weight: 500;
+  text-align: center;
+  color: #1E293B;
+  font-size: 1.11em;
+  letter-spacing: 0.01em;
+}
+
+.resume-download-btn {
+  background-color: #3294c5;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 24px;
+  font-size: 1.09em;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.17s, box-shadow 0.15s;
+  box-shadow: 0 2px 9px rgba(56,135,190,0.13);
+  outline: none;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.resume-download-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.35);
+  filter: brightness(1.25);
+  font-size: 1em;
+  z-index: 10;
+
+}
+.resume-download-btn:active{
+    filter: brightness(0.65);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+  transform: scale(1.05);
+}
+
+
+.corner-btn.dark-toggle {
+  top: 0;
+  right: 125px; /* positioned left of Projects button */
+  border-radius: 0;
+  background: #000000; /* black in light mode */
+  color: #ffffff;      /* white text in light mode */
+  z-index: 100;
+  font-weight: 600;
+}
+
+.corner-btn.dark-toggle:hover {
+  filter: brightness(1.2);
+}
+
+/* ===============================
+   FULL DARK MODE THEME
+================================= */
+body.dark-mode {
+  background: url("images/background_image/dark.jpg") no-repeat center center fixed;
+  background-size: cover;
+  color: #fff; /* all text white */
+}
+
+/* Make all text white in dark mode */
+body.dark-mode * {
+  color: #fff !important;
+}
+
+/* Boxes with dark backgrounds */
+body.dark-mode .whatsapp-bubble {
+  background: rgba(255, 255, 255, 0.1) !important;
+  border-color: #777 !important;
+}
+
+body.dark-mode .corner-btn {
+  background: #2563eb;
+  color: #fff !important;
+}
+
+/* Invert dark mode toggle itself */
+body.dark-mode .corner-btn.dark-toggle {
+  background: #ffffff !important; /* white in dark mode */
+  color: #000000 !important;      /* black text in dark mode */
+}
+
+body.dark-mode .contact-box,
+body.dark-mode .education-box,
+body.dark-mode .experience-box,
+body.dark-mode .projects-box {
+  background: #111827 !important;
+  border-color: #374151 !important;
+}
+
+body.dark-mode .resume-download-section {
+  background: rgba(31, 41, 55, 0.9) !important;
+}
+
+body.dark-mode .resume-download-text {
+  color: #fff !important;
+}
+
+body.dark-mode .resume-download-btn {
+  background-color: #3b82f6 !important;
+  color: #fff !important;
+}
+.toggle-switch {
+  position: fixed;
+  top: 32px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 70px;
+  height: 38px;
+  background: #e4e4e7;
+  border: none;
+  border-radius: 19px;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  transition: background 0.4s;
+}
+
+.toggle-switch::before {
+  content: "";
+  position: absolute;
+  top: 5px;
+  left: 5px;
+  width: 28px;
+  height: 28px;
+  background: #f5f5f5;
+  border-radius: 50%;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.10);
+  transition: left 0.4s, background 0.4s;
+}
+.corner-btn.dark-toggle {
+  /* padding-top: 20px; */
+  box-sizing:0px ;
+  top: 0;
+  right: 260px; /* Assuming top-right button is 250px wide, adding 10px gap */
+  border-radius: 0 0 20px 20px;
+  background: #000000; /* Choose visible dark mode toggle bg */
+  color: #ffffff;
+  z-index: 100;
+  font-weight: 600;
+  font-size: 1.2em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 50;
+  width: 60px;
+  height: 60px;
+}
+
+.corner-btn.dark-toggle:hover {
+  filter: brightness(1.2);
+}
