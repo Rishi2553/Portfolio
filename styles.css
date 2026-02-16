@@ -152,8 +152,9 @@ body {
   top: 50%;
   left: 25vw;
   transform: translate(-50%, -50%);
-  min-width: 400px;
-  max-width: 340px;
+  width: min(90vw, 420px);
+  min-width: 280px;
+  max-width: 420px;
   background: rgba(178, 238, 238, 0.85);
   border: 2px solid #6B7280;
   border-radius: 16px;
@@ -194,8 +195,9 @@ body {
   top: 50%;
   left: 25vw;
   transform: translate(-50%, -50%);
-  min-width: 400px;
-  max-width: 340px;
+  width: min(90vw, 420px);
+  min-width: 280px;
+  max-width: 420px;
   background: rgba(178, 238, 238, 0.85);
   border: 2px solid #6B7280;
   border-radius: 16px;
@@ -233,8 +235,9 @@ body {
   top: 50%;
   left: 75vw;
   transform: translate(-50%, -50%);
-  min-width: 400px;
-  max-width: 340px;
+  width: min(90vw, 420px);
+  min-width: 280px;
+  max-width: 420px;
   background: rgba(178, 238, 238, 0.85);
   border: 2px solid #6B7280;
   border-radius: 16px;
@@ -277,8 +280,9 @@ body {
   top: 50%;
   left: 75vw;
   transform: translate(-50%, -50%);
-  min-width: 400px;
-  max-width: 340px;
+  width: min(90vw, 420px);
+  min-width: 280px;
+  max-width: 420px;
   background:rgba(178, 238, 238, 0.85);
   border: 2px solid #6B7280;
   border-radius: 16px;
@@ -319,9 +323,11 @@ body {
   .education-box,
   .experience-box,
   .projects-box {
-    left: 10vw !important;
-    min-width: 220px;
-    max-width: 260px;
+    left: 50% !important;
+    transform: translate(-50%, -50%);
+    width: 90vw;
+    min-width: 0;
+    max-width: 90vw;
     padding: 24px 18px;
   }
   .profile-container {
@@ -394,19 +400,7 @@ body {
 }
 
 
-.corner-btn.dark-toggle {
-  top: 0;
-  right: 125px; /* positioned left of Projects button */
-  border-radius: 0;
-  background: #000000; /* black in light mode */
-  color: #ffffff;      /* white text in light mode */
-  z-index: 100;
-  font-weight: 600;
-}
-
-.corner-btn.dark-toggle:hover {
-  filter: brightness(1.2);
-}
+/* (removed duplicate dark-toggle styles to prevent misalignment) */
 
 /* ===============================
    FULL DARK MODE THEME
@@ -487,12 +481,11 @@ body.dark-mode .resume-download-btn {
   transition: left 0.4s, background 0.4s;
 }
 .corner-btn.dark-toggle {
-  /* padding-top: 20px; */
-  box-sizing:0px ;
+  box-sizing: border-box;
   top: 0;
-  right: 260px; /* Assuming top-right button is 250px wide, adding 10px gap */
+  right: 260px; /* placed left of Projects button */
   border-radius: 0 0 20px 20px;
-  background: #000000; /* Choose visible dark mode toggle bg */
+  background: #000000; /* black in light mode */
   color: #ffffff;
   z-index: 100;
   font-weight: 600;
@@ -501,11 +494,20 @@ body.dark-mode .resume-download-btn {
   align-items: center;
   justify-content: center;
   cursor: pointer;
-  padding: 50;
+  padding: 0;
   width: 60px;
   height: 60px;
 }
 
 .corner-btn.dark-toggle:hover {
   filter: brightness(1.2);
+}
+
+@media (max-width: 600px) {
+  .corner-btn.dark-toggle {
+    right: 100px;
+    width: 48px;
+    height: 48px;
+    font-size: 1em;
+  }
 }

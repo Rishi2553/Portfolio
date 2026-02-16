@@ -18,10 +18,10 @@ const experienceBox = document.getElementById('experienceBox');
 const projectsBox = document.getElementById('projectsBox');
 
 const messageData = {
-  'top-left': 'Here are my contact details.',
-  'top-right': 'These are my projects. For more, please visit my GitHub profile in the Contacts section.',
-  'bottom-left': 'These are my educational qualifications.',
-  'bottom-right': 'This is an overview of my work experience.'
+  'top-left': 'Here are my contact details. Feel free to reach out for collaboration or opportunities.',
+  'top-right': 'Here are some of my projects. For more, please visit my GitHub profile in the Contacts section.',
+  'bottom-left': 'Here is an overview of my educational background and qualifications.',
+  'bottom-right': 'Here is a summary of my professional work experience.'
 };
 
 let hoverTimeout = null;
