@@ -1,3 +1,18 @@
+(function() {
+  const cacheReloadKey = 'portfolioFullReloadDone';
+
+  window.addEventListener('pageshow', function(event) {
+    if (event.persisted) {
+      window.location.reload();
+    }
+  });
+
+  if (!sessionStorage.getItem(cacheReloadKey)) {
+    sessionStorage.setItem(cacheReloadKey, 'true');
+    window.location.reload();
+  }
+})();
+
 const hoverImages = {
   'top-left': 'images/profile_images/leftTop_facing.jpg',
   'top-right': 'images/profile_images/rightTop_faceing.jpg',
